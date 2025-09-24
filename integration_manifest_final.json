@@ -1,0 +1,77 @@
+{
+  "total_models": 6,
+  "loaded_models": 6,
+  "ready_models": 6,
+  "failed_models": 0,
+  "model_status": {
+    "hepatic_vein_invasion": {
+      "loaded": true,
+      "model_name": "hv_invasion_model",
+      "algorithm": "ensemble_with_optimized_threshold",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "binary",
+      "file_size_mb": 33.1,
+      "performance": "0.977 (acc)"
+    },
+    "metastasis": {
+      "loaded": true,
+      "model_name": "metastasis_model",
+      "algorithm": "xgboost_ensemble_with_hard_negative_mining",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "binary",
+      "file_size_mb": 3.21,
+      "performance": "0.957 (acc)"
+    },
+    "portal_vein_invasion": {
+      "loaded": true,
+      "model_name": "portal_vein_invasion",
+      "algorithm": "XGBoost_Enhanced",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "binary",
+      "file_size_mb": 0.79,
+      "performance": "0.971 (acc)"
+    },
+    "tumor_number": {
+      "loaded": true,
+      "model_name": "tumor_number",
+      "algorithm": "XGBoost_Regularized",
+      "task_type": "classification",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "int",
+      "file_size_mb": 1.41,
+      "performance": "0.816 (acc)"
+    },
+    "tumor_type": {
+      "loaded": true,
+      "model_name": "tumor_type",
+      "algorithm": "LightGBM_Baseline",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "string",
+      "file_size_mb": 1.03,
+      "performance": "0.997 (acc)"
+    },
+    "tumor_size": {
+      "loaded": true,
+      "model_name": "tumor_size",
+      "algorithm": "GradientBoosting_Enhanced",
+      "task_type": "regression",
+      "integration_ready": true,
+      "input_format": "text",
+      "output_format": "float",
+      "file_size_mb": 3.32,
+      "performance": "1.191 (rmse)"
+    }
+  },
+  "ready_for_integration": true,
+  "critical_issues": [],
+  "timestamp": "2025-09-23T19:15:04.103899"
+}

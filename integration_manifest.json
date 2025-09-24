@@ -1,0 +1,83 @@
+{
+  "timestamp": "2025-09-23T18:00:31.830962",
+  "models_loaded": [
+    "hepatic_vein_invasion",
+    "metastasis",
+    "tumor_number",
+    "tumor_type"
+  ],
+  "model_status": {
+    "hepatic_vein_invasion": {
+      "status": "loaded",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/hv_invasion_model.pkl",
+      "source": "base_directory",
+      "model_type": "ensemble_with_optimized_threshold",
+      "algorithm": "ensemble_with_optimized_threshold",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "file_size_mb": 33.099101066589355,
+      "accuracy": 0.9774193548387097
+    },
+    "metastasis": {
+      "status": "loaded",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/metastasis_model.pkl",
+      "source": "base_directory",
+      "model_type": "xgboost_ensemble_with_hard_negative_mining",
+      "algorithm": "xgboost_ensemble_with_hard_negative_mining",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "file_size_mb": 3.2124385833740234,
+      "accuracy": 0.9571428571428572,
+      "f1_score": 0.6059322033898306,
+      "precision": 0.8614457831325302,
+      "recall": 0.4673202614379085
+    },
+    "portal_vein_invasion": {
+      "status": "error",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/portal_vein_invasion_model.pkl",
+      "source": "base_directory",
+      "error": "invalid load key, '\\x0f'."
+    },
+    "tumor_number": {
+      "status": "loaded",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/tumor_number_model.pkl",
+      "source": "base_directory",
+      "model_type": "unknown",
+      "algorithm": "XGBoost_Regularized",
+      "task_type": "classification",
+      "integration_ready": true,
+      "file_size_mb": 1.4061346054077148,
+      "test_accuracy": 0.8159754224270354
+    },
+    "tumor_type": {
+      "status": "loaded",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/tumor_type_model.pkl",
+      "source": "base_directory",
+      "model_type": "unknown",
+      "algorithm": "LightGBM_Baseline",
+      "task_type": "binary_classification",
+      "integration_ready": true,
+      "file_size_mb": 1.0313968658447266,
+      "test_accuracy": 0.9969278033794163
+    },
+    "tumor_size": {
+      "status": "error",
+      "path": "/Users/jonggichoi/Library/CloudStorage/Dropbox/Research/Working on/4_NLP radiology/tumor_size_model.pkl",
+      "source": "base_directory",
+      "error": "Can't get attribute 'EnhancedTumorSizeRuleExtractor' on <module '__main__'>"
+    }
+  },
+  "integration_ready": [
+    "hepatic_vein_invasion",
+    "metastasis",
+    "tumor_number",
+    "tumor_type"
+  ],
+  "integration_issues": [],
+  "missing_models": [
+    "portal_vein_invasion",
+    "tumor_size"
+  ],
+  "total_models": 4,
+  "ready_for_integration": true
+}
